@@ -7,7 +7,7 @@
 <p align="center"><em>Food diary web app with calendar, photos and PDF export</em></p>
 
 <p align="center">
-  <a href="https://diario-alimentar.onrender.com"><strong>🔗 Abrir o Diário Alimentar</strong></a>
+  <a href="https://diario-alimentar-jgmq.onrender.com"><strong>🔗 Abrir o Diário Alimentar</strong></a>
 </p>
 
 <p align="center">
@@ -50,7 +50,7 @@ Anotar em papel ou no bloco de notas funciona mal: falta horário, fica difícil
 
 ## Como usar
 
-1. Acesse **[diario-alimentar.onrender.com](https://diario-alimentar.onrender.com)** pelo celular ou pelo computador.
+1. Acesse **[diario-alimentar-jgmq.onrender.com](https://diario-alimentar-jgmq.onrender.com)** pelo celular ou pelo computador.
 2. Crie uma conta com nome, usuário, e-mail e senha.
 3. Se quiser, instale na tela inicial do celular: no navegador, use *Adicionar à tela inicial*. Ele abre como um aplicativo.
 
